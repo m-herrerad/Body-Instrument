@@ -38,24 +38,24 @@ function preload() {
   bodySegmentation = ml5.bodySegmentation("SelfieSegmentation", options);
 
   // Upload images for the diferent parts of the 'game'
-  start = loadImage("/Final_Proyect/assets/start.png");
-  startBackground = loadImage("/Final_Proyect/assets/startBackground.png");
-  backgroundVideo = loadImage("/Final_Proyect/assets/backgroundVideo.png");
-  mouse = loadImage("/Final_Proyect/assets/mouse.png");
-  instructions1 = loadImage("/Final_Proyect/assets/Instructions1.png");
-  instructions2 = loadImage("/Final_Proyect/assets/Instructions2.png");
-  instructions3 = loadImage("/Final_Proyect/assets/Instructions3.png");
-  frame = loadImage("/Final_Proyect/assets/Frame.png");
-  time = loadImage("/Final_Proyect/assets/Time.png");
-  record = loadImage("/Final_Proyect/assets/Record.png");
-  download = loadImage("/Final_Proyect/assets/Download.png");
+  start = loadImage("/assets/start.png");
+  startBackground = loadImage("/assets/startBackground.png");
+  backgroundVideo = loadImage("/assets/backgroundVideo.png");
+  mouse = loadImage("/assets/mouse.png");
+  instructions1 = loadImage("/assets/Instructions1.png");
+  instructions2 = loadImage("/assets/Instructions2.png");
+  instructions3 = loadImage("/assets/Instructions3.png");
+  frame = loadImage("/assets/Frame.png");
+  time = loadImage("/assets/Time.png");
+  record = loadImage("/assets/Record.png");
+  download = loadImage("/assets/Download.png");
 
-  //Uploading drum soundas
-  drum_1 = loadSound("/Final_Proyect/assets/Drum1.mp3");
-  drum_2 = loadSound("/Final_Proyect/assets/Drum2.mp3");
-  drum_3 = loadSound("/Final_Proyect/assets/Drum3.mp3");
-  drum_4 = loadSound("/Final_Proyect/assets/Drum4.mp3");
-  beat = loadSound("/Final_Proyect/assets/Beat.mp3");
+  //Uploading drum sounds
+  drum_1 = loadSound("/assets/Drum1.mp3");
+  drum_2 = loadSound("/assets/Drum2.mp3");
+  drum_3 = loadSound("/assets/Drum3.mp3");
+  drum_4 = loadSound("/assets/Drum4.mp3");
+  beat = loadSound("/assets/Beat.mp3");
 }
 
 function setup() {
